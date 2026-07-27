@@ -131,8 +131,10 @@ int main(){
    // Display(arr);
    // printf("Size of array after Append a value: \n%d\n", arr.length);
 
-   printf("\n%d\n", BinarySearch(&arr, 5));
-   Display(arr);
+   //printf("\n%d\n", BinarySearch(&arr, 5));
+   //Display(arr);
+
+   printf("%d ", Max(arr));
     
 
     return 0;

@@ -61,7 +61,10 @@ int Stack :: isFull(){
 }
 
 int Stack :: stackTop(){
-
+    if (top){
+        return top->data;
+    }
+    return -1;
 }
 
 int Stack::peek(int index) {
