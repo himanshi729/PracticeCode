@@ -8,7 +8,6 @@ int main() {
 
     // Append 5 zeros
     string data = message + "00000";
-
     int n = generator.length();
 
     // Modulo-2 division (XOR)
